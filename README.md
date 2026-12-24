@@ -4,27 +4,37 @@ This project focuses on analyzing bank customer churn to identify key factors in
 # Business Question
 The Bank want to know what factor influence customer churn in the bank and how can the bank identify the customers who are more likely to leave in order to improve customer retention.
 
-## 🛠️ Teck Stack
-- 🗄️ **SQL Server** – Data Cleaning, Data Extraction, Data Transformation & Data Analysis.
-- 📊 **Power BI** – Data Visualization, Interactive Dashboards & Business Insights.
-- 📈 **DAX** – Creating Measures & KPIs.
-- 📁 **Microsoft Excel** – Data Inspection & Preliminary Analysis.
+# Business Objective
+The primary objective of this project is to analyze customer churn patters and identify the key factors influencing customer churn in the bank by performing exploratory data analysis (EDA) using python to improve customer retention and reduce churn.
 
+## 🛠️ Tools & Technologies
+- **Programming Language:** Python
+- **Development Environment:** Jupyter Notebook
+- **Data Manipulation & Analysis:** NumPy, Pandas
+- **Data Visualization:** Matplotlib, Seaborn
+- 
 ## Data Source 
-The Amazon delivery csv dataset used in the dashboard contains 43739 rows and 16 columns these columns are:
-
-Order_ID,	Agent_Age,	Agent_Rating,	Store_Latitude,	Store_Longitude,	Drop_Latitude,	Drop_Longitude,	Order_Date,	Order_Time,	Pickup_Time, Weather,	Traffic, Vehicle, Area, Delivery_Time,	Category.
-
-The dataset used in this project was sourced from kaggle and is used for educational and portfolio purposes. It contains Amazon delivery  information, which was analyzed using SQL and visualized through Power BI to evaluate Amazon's delivery performance and generate key business insights.
+The Bank_Churn_Messy excel dataset used in the dashboard contains two tables:
+1. 
 
 
-## Key Features & Insights
-📌  KPIs
-- Total Order= 43739
-- Average Delivery Time = 124.9
-- On Time Delivery Percentage = 10.8%
-- Delayed Order = 39.01k
-- Average Agent Rating = 4.6
+The dataset used in this project was sourced from Maven Analytics and is used for educational and portfolio purposes. It contains bank churn information, which was analyzed using Python to identify customers who are more likely to leave the bank in order to improve customer retention.
+
+## 🧹 Data Cleaning & Preprocessing
+
+- Dropped unnecessary columns.
+- Removed the € symbol from relevant values.
+- Replaced values in the `IsActiveMember` column.
+- Replaced values in the `Geography` column.
+- Changed data types to ensure data consistency.
+
+  
+## Exploratory Data Analysis
+The project investigate the following questions:
+-
+-
+-
+
 
 
 ## 🔍 Key Insights
@@ -46,7 +56,6 @@ The dataset used in this project was sourced from kaggle and is used for educati
 - Customer with 2 product have the lowest churn rate (7.58) while customers with (3,4) products have the highest churn rate  whereas customrts with only 1 product have a moderately high churn rate (27.73).
 - Inactive customers are most likely to leave the bank.
 - The Customers with a credit card are slightly more likely to leave the bank compare to customer withought a credit card the diffrence is minimal 1 % means it has almost no imapact weather a customer leaves.
-
 
 ## Business Recommendation
 - Bank should do retention campaigns targetting customers from germany, perticularly  54-72 age  and female customers.
