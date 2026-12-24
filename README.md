@@ -24,7 +24,6 @@ CustomerId,	Surname,	CreditScore,	Geography,	Gender,	Age,	Tenure,	EstimatedSalar
 The dataset used in this project was sourced from Maven Analytics and is used for educational and portfolio purposes. It contains bank churn information, which was analyzed using Python to identify customers who are more likely to leave the bank in order to improve customer retention.
 
 ## 🧹 Data Cleaning & Preprocessing
-
 - Dropped unnecessary columns.
 - Removed the € symbol from relevant values.
 - Replaced values in the `IsActiveMember` column.
@@ -34,11 +33,24 @@ The dataset used in this project was sourced from Maven Analytics and is used fo
   
 ## Exploratory Data Analysis
 The project investigate the following questions:
--
--
--
-
-
+- What is churn rate?
+- What is retention rate?
+- What is the average credit score?
+- What is average tenure?
+- How many customers are active?
+- What is the distribution of customers across different credit score group?
+- Which age group has the highest customer churn rate?
+- Which geographical location has the highest customer churn rate?
+- Does gender influence customer churn?
+- Does customer age influence the probability of leaving the bank?
+- Does credit score influence the customer churn?
+- Does customer with higher bank balance have a higher probability of leaving the bank?
+- Does estimate salary influence customer churn?
+- Does customer tenure influence customer churn?
+- Does the number of bank products owned by customers affect churn?
+- Are inactive customers more likely to leave the bank compare to active customers?
+- Are customers withought credit  card more likely to leave the bak?
+- what is the correlation between numerical variables.
 
 ## 🔍 Key Insights
 - Customer Churn rate is 20.38.
