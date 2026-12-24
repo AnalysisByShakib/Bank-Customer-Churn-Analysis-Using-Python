@@ -29,8 +29,13 @@ The dataset used in this project was sourced from Maven Analytics and is used fo
 - Replaced values in the `IsActiveMember` column.
 - Replaced values in the `Geography` column.
 - Changed data types to ensure data consistency.
+- Dropped NaN values.
+- Checked for missing and duplicate records.
 
-  
+ ## Data quality result
+- No duplicate rows were found in the dataset.
+- Identified 10 missing (NaN) values during data quality checks.
+
 ## Exploratory Data Analysis
 The project investigate the following questions:
 - What is churn rate?
@@ -81,3 +86,4 @@ transections and digital banking benefits.
 - Bank should communicate to high-value customers to understand their expectations and introduce them premium banking services.
 
 ## Business Impact
+Bank can use these insights and reccommendations to help banks identify high-risk customers, improve customer retention strategies, and reduce customer attrition.
