@@ -26,9 +26,10 @@ The dataset used in this project was sourced from Maven Analytics and is used fo
 ## 🧹 Data Cleaning & Preprocessing
 - Dropped unnecessary columns.
 - Removed the € symbol from relevant values.
-- Replaced values in the IsActivemember column.
-- Replaced values in the Geography column.
+- Replaced values in the (IsActiveMember) column.
+- Replaced values in the (Geography) column.
 - Changed data types to ensure data consistency.
+- Mapped values in HasCrCard
 - Dropped NaN values.
 - Checked for missing and duplicate records.
 
