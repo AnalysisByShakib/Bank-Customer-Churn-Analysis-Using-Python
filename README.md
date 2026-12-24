@@ -12,7 +12,7 @@ The primary objective of this project is to analyze customer churn patters and i
 - **Development Environment:** Jupyter Notebook
 - **Data Manipulation & Analysis:** NumPy, Pandas
 - **Data Visualization:** Matplotlib, Seaborn
-- 
+  
 ## Data Source 
 The Bank_Churn_Messy excel dataset used in the exploratory data analysis contains two tables:
 1. Customer_Info = 10001 rows & 8 columns:
