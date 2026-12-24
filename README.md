@@ -28,6 +28,25 @@ The dataset used in this project was sourced from kaggle and is used for educati
 
 
 ## 🔍 Key Insights
+- Customer Churn rate is 20.38.
+- Customer Retantion rate is 79.62.
+- Average CreditScore is 650.55.
+- Customers Average Tenure is 5.01.
+- Active Customers are 5149.
+- Credit score 650-750 has the highest customer count by 3476 whereas 350-450 has the lowest customer count by 185 only.
+- Highest and lowest age group heve the lowest customer churn rate while mid age group  36 to 72 have the highest churne rate.
+- Germany has the highest customer churn rate at 32.4%, indicating that customers in Germany are more likely to leave the bank compared to customers in France and Spain.
+- Female customer has the highest churn rate by gender.
+- Customers between 54-72 AgeGroup are significantly more likely to leave the bank.
+- lowest creditscore has the highest churn rate and the highest creditscore has the lowest churn rate.
+- lowest creditscore is one of the most important reason of customer churn.
+- The customers with highest bank balance has the highest probablity of leaving the bank.
+- The highest estimatedSalary influencing customer churn.
+- Tenure has litle impact on churn because the diffrence here is 0.10.
+- Customer with 2 product have the lowest churn rate (7.58) while customers with (3,4) products have the highest churn rate  whereas customrts with only 1 product have a moderately high churn rate (27.73).
+- Inactive customers are most likely to leave the bank.
+- The Customers with a credit card are slightly more likely to leave the bank compare to customer withought a credit card the diffrence is minimal 1 % means it has almost no imapact weather a customer leaves.
+
 
 ## Business Recommendation
 - Bank should do retention campaigns targetting customers from germany, perticularly  54-72 age  and female customers.
