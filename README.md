@@ -32,7 +32,7 @@ The dataset used in this project was sourced from Maven Analytics and is used fo
 - Dropped NaN values.
 - Checked for missing and duplicate records.
 
- ## Data quality result
+ ## Data Quality Result
 - No duplicate rows were found in the dataset.
 - Identified 10 missing (NaN) values during data quality checks.
 
