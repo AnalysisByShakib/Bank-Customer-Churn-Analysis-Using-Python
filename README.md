@@ -14,9 +14,12 @@ The primary objective of this project is to analyze customer churn patters and i
 - **Data Visualization:** Matplotlib, Seaborn
 - 
 ## Data Source 
-The Bank_Churn_Messy excel dataset used in the dashboard contains two tables:
-1. 
+The Bank_Churn_Messy excel dataset used in the exploratory data analysis contains two tables:
+1. Customer_Info = 10001 rows & 8 columns:
+CustomerId,	Surname,	CreditScore,	Geography,	Gender,	Age,	Tenure,	EstimatedSalary
 
+2. Account_Info = 10002 & 7 columns:
+ CustomerId,	Balance,	NumOfProducts,	HasCrCard,	Tenure,	IsActiveMember,	Exited
 
 The dataset used in this project was sourced from Maven Analytics and is used for educational and portfolio purposes. It contains bank churn information, which was analyzed using Python to identify customers who are more likely to leave the bank in order to improve customer retention.
 
